@@ -12,8 +12,8 @@ export function Projects() {
           <button key={filter} type="button" aria-pressed={selected === filter} onClick={() => onSelect(filter)}>{filter}</button>
         ))}
       </div>
-      <h2 id="projects-heading" className="section-title">PERSONNAL PROJECT</h2>
-      <div className="project-results" aria-live="polite">
+      <h2 id="projects-heading" className="section-title">PERSONAL PROJECT</h2>
+      <div className="project-results flex flex-wrap justify-center gap-6" aria-live="polite">
         {selected === 'Desktop App UI' ? (
           <p className="empty-projects">Nenhum projeto nesta categoria.</p>
         ) : (
@@ -23,6 +23,7 @@ export function Projects() {
             <p>O Finance+ é uma aplicação web de organização financeira que ajuda o usuário a controlar seus gastos, acompanhar receitas e despesas, definir orçamentos e visualizar sua situação financeira por meio de gráficos e relatórios.</p>
           </Link>
         )}
+        {(selected === 'Best Works' || selected === 'Web UI') && <Link className="project-card mx-auto block text-left" to="/projects/clinica-integrada"><div className="project-thumb flex min-h-40 flex-col items-center justify-center rounded-xl bg-emerald-950 p-6 text-white"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="4" y="4" width="40" height="40" rx="12" fill="#28765C"/><path d="M24 14v20M14 24h20" stroke="white" strokeWidth="5" strokeLinecap="round"/></svg><strong className="mt-3 text-xl">Clínica Ceuma</strong><span className="text-sm">Atendimento conectado</span></div><h3 className="text-center">Clínica Integrada</h3><p>Protótipo acadêmico que conecta pacientes e recepção das clínicas-escola, com catálogo de serviços, solicitações de atendimento e acompanhamento por protocolo.</p></Link>}
       </div>
     <Repositories />
     </section>
