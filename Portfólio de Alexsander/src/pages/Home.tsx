@@ -1,0 +1,1 @@
+export function Home(){return <section id="home" className="hero px-4 text-center" aria-label="Apresentação"><h1>Oi, eu sou Alexsander</h1><p>Dev Front-End</p></section>}
