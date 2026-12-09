@@ -1,6 +1,6 @@
 # Portfólio de Alexsander
 
-Portfólio profissional de um estudante de Engenharia da Computação com foco em desenvolvimento front-end. Apresenta habilidades, projetos, estudo de caso Finance+ e repositórios públicos do GitHub.
+Portfólio profissional de um estudante de Engenharia da Computação com foco em desenvolvimento front-end. Apresenta habilidades, projetos, estudos de caso Finance+ e Clínica Integrada e repositórios públicos do GitHub.
 
 ## Acesso
 - [Código-fonte](https://github.com/Alexcax/portifolio-alex-vercel)
@@ -29,7 +29,7 @@ Validação: `npm run lint`, `npm run build` e `npm run preview`.
 - hooks: acesso reutilizável ao tema.
 
 ## Funcionalidades
-Rotas /, /about, /skills, /projects, /projects/finance-plus e /contact. Tema persistido localmente. Projetos carregados via API pública com estados de carregamento, erro e lista vazia. A API pode limitar requisições anônimas. O formulário de newsletter é demonstrativo e o e-mail de contato é provisório.
+Rotas /, /about, /skills, /projects, /projects/finance-plus, /projects/clinica-integrada e /contact. Tema persistido localmente. Projetos carregados via API pública com estados de carregamento, erro e lista vazia. A API pode limitar requisições anônimas. O formulário de newsletter é demonstrativo e o e-mail de contato é provisório.
 
 ## Publicação
 Na Vercel, importe o repositório, selecione a pasta Portfólio de Alexsander como Root Directory, use Vite, comando npm install, build npm run build e saída dist. O vercel.json configura fallback SPA. Na Netlify, use a mesma pasta e saída dist; public/_redirects configura o fallback.
@@ -45,3 +45,8 @@ Separar pages, components e services reduz o acoplamento, facilita a manutençã
 
 ## Reflexão — documentação e publicação
 Um projeto documentado e publicado demonstra capacidade de concluir o ciclo de desenvolvimento e permite que recrutadores avaliem o resultado real, a organização e as decisões técnicas. O README costuma ser o primeiro contato com o repositório: explica o objetivo, as tecnologias, como executar o projeto e onde acessar a demonstração. Uma documentação clara reduz barreiras para avaliar e reproduzir o trabalho.
+
+## Projetos em destaque
+- Finance+: organização financeira.
+- [Clínica Integrada](https://projeto-clinica-delta.vercel.app): protótipo acadêmico para consulta de serviços e solicitações de agendamento.
+- [Perfil GitHub](https://github.com/Alexcax).
